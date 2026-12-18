@@ -2,7 +2,7 @@ package maratonajava.introducao;
 
 public class Estudo {
     public static void main(String[] args){
-        byte dia = 10;
+        byte dia = 10 ;
         switch (dia){
             case 1:
                 System.out.println("Domingo");
