@@ -29,9 +29,9 @@ public class Estudo {
                 default:
                 System.out.println("opção inválida");
                     break;
-
-
         }
+
+        System.out.println("Opa eai mano");
         
 
     }
