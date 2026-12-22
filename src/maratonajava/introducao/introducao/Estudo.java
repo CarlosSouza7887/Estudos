@@ -1,4 +1,4 @@
-package maratonajava.introducao;
+package maratonajava.introducao.introducao;
 
 public class Estudo {
     public static void main(String[] args){

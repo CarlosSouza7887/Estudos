@@ -1,4 +1,4 @@
-package maratonajava.introducao;
+package maratonajava.introducao.introducao;
 
 public class Arrays {
     public static void main(String[] args) {
