@@ -8,5 +8,10 @@ public class PessoaTest {
         pessoa.nome = "Henry";
         pessoa.idade = 20;
         pessoa.sexo = 'M';
+
+
+        System.out.println(pessoa.nome);
+        System.out.println(pessoa.idade);
+        System.out.println(pessoa.sexo);
     }
 }
